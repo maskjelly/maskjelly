@@ -8,7 +8,7 @@ Before that I built payments at [ReferRush](https://referrush.com) and search at
 
 I won silver in the National Math Olympiad at 15, and twice at 16. At 17 I hacked Rice University’s website and told them how to fix it. A professor brought me to the University of Waterloo as a researcher, and I was admitted to study computer engineering. It wasn’t for me. I left at 17.
 
-I write systems in Rust, and I [write about what breaks, and why](https://whiteye.in/blog).
+I [write about what breaks, and why](https://whiteye.in/blog).
 
 [whiteye.in](https://whiteye.in) &nbsp; [Résumé](https://whiteye.in/resume) &nbsp; [X](https://x.com/aaryantwt) &nbsp; [Email](mailto:aaryan@whiteye.in)
 
